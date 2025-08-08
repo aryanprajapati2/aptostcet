@@ -1,0 +1,16 @@
+[package]
+name = "aryan"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0x2b105e2231426f088a1d0953ccee52368bfcd76aeb8ec14c1a1547c3626d8e4c"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
